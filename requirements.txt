@@ -1,0 +1,10 @@
+# Tested environment (Python 3.11 or later)
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+joblib==1.5.3
+fastapi==0.128.2
+uvicorn==0.48.0
+httpx
+matplotlib
+notebook
